@@ -44,7 +44,7 @@ zakaj:
   uvod: >-
     Generičen načrt tekaškega treninga danes naredi že vsaka AI aplikacija.
     Razlika je v tem, da tvoj načrt pišem in analiziram jaz in ga prilagajam na
-    podlagi večletnih izkušenj tekaškega trenerstva.
+    podlagi 10 let izkušenj s tekaškim trenerstvom.
   kartice:
     - naslov: Kineziolog, ne samo trener
       besedilo: >-
@@ -171,13 +171,14 @@ cena:
     - Sprotne prilagoditve načrta
     - Vaje za moč in preventivo poškodb
     - Komunikacija prek Vibra ali Whatsappa
+    - Mesečni video klic (po želji)
     - Strategija za tekmo (tempo, prehrana)
 o_meni:
   naslov: O meni
   odstavki:
     - >-
       Sem Nejc Bončina, tekaški trener, trener atletike in magister
-      kineziologije iz Škofje Loke. Treniram vse od rekreativcev, ki tečejo
+      kineziologije iz Škofje Loke. Tekače treniram že 10 let, vse od rekreativcev, ki tečejo
       svojih prvih 5 km, do tekmovalcev, ki osvajajo državne naslove.
     - >-
       Sem trener v Atletskem klubu Škofja Loka, vodim skupino Loški tekači in
@@ -225,6 +226,6 @@ vprasanja:
 zakljucek:
   naslov: Imaš cilj za naslednjo sezono?
   besedilo: >-
-    Izpolni kratek vprašalnik. V nekaj dneh se ti oglasim in se dogovoriva za
+    Izpolni kratek vprašalnik. V 48 urah se ti oglasim in se dogovoriva za
     začetek.
   prijavnica: https://docs.google.com/forms/d/e/1FAIpQLSeo4SS3bxL1d8Ce5k1pyg4K5ddnfFTUfznoUV3ROJ6v_RVGVQ/viewform
