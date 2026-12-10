@@ -117,14 +117,15 @@ mnenja:
 kako:
   naslov: Kako poteka trenerstvo
   uvod: >-
-    Vse poteka prek platforme intervals.icu in Viberja. Jaz načrtujem in
-    analiziram, ti tečeš.
+    Vse poteka prek platforme intervals.icu. Jaz načrtujem in analiziram, ti
+    tečeš. Za vsa vprašanja pa sva v stalni komunikaciji prek Vibra ali
+    Whatsappa.
   koraki:
     - naslov: Prijava in pogovor
       besedilo: >-
         Izpolniš kratek vprašalnik o ciljih, izkušnjah, poškodbah in o tem,
-        koliko časa imaš za trening. Potem se slišiva po Viberju in urediva
-        celoten proces "onboardinga".
+        koliko časa imaš za trening. Potem se slišiva po Vibru ali Whatsappu in
+        urediva celoten proces "onboardinga".
     - naslov: Prvi načrt
       besedilo: >-
         Načrt dobiš v platformo intervals.icu, od tam se treningi prenesejo na
@@ -135,7 +136,7 @@ kako:
         napora) in kako si se regeneriral (spanje, srčni utrip v mirovanju,
         HRV). Dobiš kratek povzetek in smernice za naslednji teden.
     - naslov: Sprotne prilagoditve
-      besedilo: Ko se kaj zalomi, mi napišeš na Viber in načrt prilagodiva.
+      besedilo: Ko se kaj zalomi, mi napišeš na Viber ali Whatsapp in načrt prilagodiva.
 zakoga:
   naslov: Za koga je online trenerstvo?
   zate:
@@ -169,7 +170,7 @@ cena:
     - Tedenska analiza treningov
     - Sprotne prilagoditve načrta
     - Vaje za moč in preventivo poškodb
-    - Komunikacija prek Vibra
+    - Komunikacija prek Vibra ali Whatsappa
     - Strategija za tekmo (tempo, prehrana)
 o_meni:
   naslov: O meni
@@ -212,15 +213,15 @@ vprasanja:
         Moji načrti za maraton večinoma trajajo 17 tednov. Če začneš z manjšo
         podlago, je pred tem smiselnih še nekaj tednov baze.
     - vprasanje: Kaj če zbolim ali imam naporen teden v službi?
-      odgovor: Napišeš mi na Viber in načrt prilagodiva.
+      odgovor: Napišeš mi na Viber ali Whatsapp in načrt prilagodiva.
     - vprasanje: Ali lahko treniram tudi v živo?
       odgovor: >-
         Ja, v Škofji Loki vodim skupino Loški tekači. Članom je online načrt na
         voljo kot dodatek za 50 € na mesec.
     - vprasanje: Kako odpovem?
       odgovor: >-
-        Kadarkoli, prek Vibra ali maila. Dovolj je, da mi to sporočiš do konca
-        meseca.
+        Kadarkoli, prek Vibra, Whatsappa ali maila. Dovolj je, da mi to sporočiš
+        do konca meseca.
 zakljucek:
   naslov: Imaš cilj za naslednjo sezono?
   besedilo: >-
