@@ -157,7 +157,9 @@ cena:
   uvod: Plačuješ mesečno. V ceni je vse, kar potrebuješ za pripravo na tekmo.
   opombe:
     - poudarek: Najprej načrt, potem račun.
-      besedilo: Račun pošljem, ko že imaš prvi načrt.
+      besedilo: >-
+        Račun pošljem, ko imaš načrt za prve 4 tedne že v aplikaciji. Tako
+        vidiš, kakšen je moj sistem dela.
     - poudarek: Si član Loških tekačev?
       besedilo: Osebni online načrt lahko dodaš k skupinskim treningom za 50 € na mesec.
   znesek: 100 €
@@ -167,28 +169,25 @@ cena:
     - Tedenska analiza treningov
     - Sprotne prilagoditve načrta
     - Vaje za moč in preventivo poškodb
-    - Komunikacija prek Viberja
+    - Komunikacija prek Vibra
     - Strategija za tekmo (tempo, prehrana)
 o_meni:
   naslov: O meni
   odstavki:
     - >-
-      Sem Nejc Bončina, magister kineziologije iz Škofje Loke. Treniram
-      rekreativce, ki tečejo svojih prvih 5 km, in tekmovalce, ki osvajajo
-      državne naslove.
+      Sem Nejc Bončina, tekaški trener, trener atletike in magister
+      kineziologije iz Škofje Loke. Treniram vse od rekreativcev, ki tečejo
+      svojih prvih 5 km, do tekmovalcev, ki osvajajo državne naslove.
     - >-
       Sem trener v Atletskem klubu Škofja Loka, vodim skupino Loški tekači in
-      kineziološki studio Kinera, kjer delam s tekači po poškodbah. Zato pri
-      načrtu ne gledam samo kilometrov, ampak tudi to, kako jih tvoje telo
-      prenaša.
+      kineziološke storitve Kinera Kineziologija, kjer delam s tekači po
+      poškodbah. Zato pri načrtu ne gledam samo kilometrov, ampak tudi to, kako
+      jih tvoje telo prenaša.
     - >-
-      Tudi sam veliko tečem, od maratona do 83 km na Backyard Ultra Ljubljana.
-      Vem, kako je trening usklajevati s službo in vsem ostalim.
-  oznake:
-    - Mag. kin.
-    - Trener AK Škofja Loka
-    - Loški tekači
-    - Kinera kineziologija
+      Kljub temu, da sem v mladosti treniral šprinte, trenutno tudi sam veliko
+      tečem, od 39min 10 km in pretečenega maratona do 83 km na Backyard Ultra
+      Ljubljana. Vem, kako je trening usklajevati s službo in vsemi ostalimi
+      obveznostmi.
   slika: /img/tekma.jpg
 vprasanja:
   naslov: Pogosta vprašanja
