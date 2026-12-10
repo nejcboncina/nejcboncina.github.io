@@ -1,0 +1,142 @@
+media:
+  input: img
+  output: /img
+
+content:
+  - name: vsebina
+    label: Besedila na strani
+    type: file
+    path: _data/vsebina.yml
+    fields:
+      - name: seo
+        label: Google (naslov zavihka in opis v iskalniku)
+        type: object
+        fields:
+          - { name: naslov, label: Naslov zavihka, type: string }
+          - { name: opis, label: Opis v Googlu (do 155 znakov), type: text }
+
+      - name: glava
+        label: Uvod (prvi del strani)
+        type: object
+        fields:
+          - { name: oznaka, label: Rdeča oznaka nad naslovom, type: string }
+          - { name: naslov, label: Glavni naslov, type: string }
+          - { name: uvod, label: Uvodno besedilo, type: text }
+          - { name: gumb, label: Besedilo na gumbih za prijavo (povsod na strani), type: string }
+          - { name: gumb_kako, label: Drugi gumb, type: string }
+          - { name: slika, label: Fotografija, type: image }
+
+      - name: vrstica
+        label: Temna vrstica pod uvodom
+        type: object
+        list: true
+        fields:
+          - { name: naslov, label: Naslov, type: string }
+          - { name: opis, label: Opis (na telefonu se ne vidi), type: string }
+
+      - name: tezave
+        label: Se najdeš v čem od tega?
+        type: object
+        fields:
+          - { name: naslov, label: Naslov, type: string }
+          - { name: besedilo, label: Besedilo pod naslovom, type: text }
+          - { name: seznam, label: Težave, type: string, list: true }
+
+      - name: zakaj
+        label: Zakaj trenirati z mano
+        type: object
+        fields:
+          - { name: naslov, label: Naslov, type: string }
+          - { name: uvod, label: Uvod, type: text }
+          - name: kartice
+            label: Kartice
+            type: object
+            list: true
+            fields:
+              - { name: naslov, label: Naslov, type: string }
+              - { name: besedilo, label: Besedilo, type: text }
+
+      - name: mnenja
+        label: Mnenja tekačev
+        type: object
+        fields:
+          - { name: naslov, label: Naslov, type: string }
+          - name: seznam
+            label: Mnenja
+            type: object
+            list: true
+            fields:
+              - { name: ime, label: Ime (brez priimka), type: string }
+              - { name: slika, label: Zamegljena profilna slika, type: image }
+              - { name: rezultat, label: Rdeča oznaka (rezultat), type: string }
+              - { name: citat, label: Citat (brez narekovajev), type: text }
+
+      - name: kako
+        label: Kako poteka
+        type: object
+        fields:
+          - { name: naslov, label: Naslov, type: string }
+          - { name: uvod, label: Uvod, type: text }
+          - name: koraki
+            label: Koraki
+            type: object
+            list: true
+            fields:
+              - { name: naslov, label: Naslov, type: string }
+              - { name: besedilo, label: Besedilo, type: text }
+
+      - name: zakoga
+        label: Za koga je
+        type: object
+        fields:
+          - { name: naslov, label: Naslov, type: string }
+          - { name: zate, label: "Zate, če:", type: string, list: true }
+          - { name: ni_zate, label: "Ni zate, če:", type: string, list: true }
+          - { name: slika, label: Fotografija, type: image }
+
+      - name: cena
+        label: Cena
+        type: object
+        fields:
+          - { name: naslov, label: Naslov, type: string }
+          - { name: uvod, label: Uvod, type: text }
+          - name: opombe
+            label: Okvirčki pod uvodom
+            type: object
+            list: true
+            fields:
+              - { name: poudarek, label: Rdeči del, type: string }
+              - { name: besedilo, label: Besedilo, type: text }
+          - { name: znesek, label: Cena, type: string }
+          - { name: obdobje, label: Obdobje, type: string }
+          - { name: vkljuceno, label: Kaj je vključeno, type: string, list: true }
+
+      - name: o_meni
+        label: O meni
+        type: object
+        fields:
+          - { name: naslov, label: Naslov, type: string }
+          - { name: odstavki, label: Odstavki, type: text, list: true }
+          - { name: oznake, label: Oznake spodaj, type: string, list: true }
+          - { name: slika, label: Fotografija, type: image }
+
+      - name: vprasanja
+        label: Pogosta vprašanja
+        type: object
+        fields:
+          - { name: naslov, label: Naslov, type: string }
+          - name: seznam
+            label: Vprašanja
+            type: object
+            list: true
+            fields:
+              - { name: vprasanje, label: Vprašanje, type: string }
+              - { name: odgovor, label: Odgovor, type: text }
+
+      - name: zakljucek
+        label: Zaključek (rdeči del)
+        type: object
+        fields:
+          - { name: naslov, label: Naslov, type: string }
+          - { name: besedilo, label: Besedilo, type: text }
+          - { name: prijavnica, label: Povezava do prijavnice, type: string }

@@ -1,0 +1,147 @@
+seo:
+  naslov: Nejc Bončina - tekaški trener
+  opis: Online tekaški trener in magister kineziologije. Osebni načrt za 10 km, polmaraton, maraton ali trail, tedenska analiza treningov in prilagoditve.
+glava:
+  oznaka: Tekaški trener · mag. kineziologije
+  naslov: Tekaški načrt, ki je narejen zate
+  uvod: Sem Nejc, magister kineziologije in tekaški trener iz Škofje Loke. Za tvoj cilj načrtujem program tekaških treningov, nato pa ga vsak teden analiziram, ga po potrebi prilagodim in ti podam dodatne napotke. Tudi ko vmes pride bolezen, služba ali dopust.
+  gumb: Začniva s treningi
+  gumb_kako: Kako poteka trenerstvo?
+  slika: /img/profil.jpg
+vrstica:
+- naslov: Načrt za tvoj cilj
+  opis: 10 km, polmaraton, maraton ali trail.
+- naslov: Trener in kineziolog
+  opis: Gledam tudi na moč in poškodbe.
+- naslov: Pregled vsak teden
+  opis: Utrip, občutek napora, napredek.
+- naslov: Pišeš direktno meni
+  opis: Na Viber. Odgovorim ti jaz.
+tezave:
+  naslov: Se najdeš v čem od tega?
+  besedilo: Pri večini tekačev problem ni premalo treninga, ampak napačni treningi ob napačnem času. To se da hitro popraviti, če nekdo redno gleda tvoje podatke.
+  seznam:
+  - Tečeš že dlje časa, časi pa se ne premaknejo.
+  - Ko dodaš kilometre, se oglasi koleno, Ahilova tetiva ali golen.
+  - Načrt iz aplikacije ne ve, da si bil ta teden bolan ali do večera v službi.
+  - Lahki teki so ti vedno malo prehitri, na intervalih pa zmanjka moči.
+  - Prijavil si se na maraton in ne veš čisto točno, kako se lotiti priprav.
+  - Vaje za moč vedno pustiš za naslednji teden.
+zakaj:
+  naslov: Zakaj trenirati z mano
+  uvod: Načrt danes naredi že vsaka aplikacija. Razlika je v tem, da tvoj načrt pišem in spremljam jaz in vem, kaj se ti dogaja.
+  kartice:
+  - naslov: Kineziolog, ne samo trener
+    besedilo: Kot kineziolog delam tudi s tekači po poškodbah. Zato imaš v načrtu vaje za moč, kilometre pa dodajava postopoma, da jih telo zdrži.
+  - naslov: Utrip in občutek pred tempom
+    besedilo: Treninge ocenjujem po utripu in občutku napora. Če je tempo hitrejši od načrtovanega, utrip in počutje pa sta v redu, je vse ok.
+  - naslov: Tedenska analiza
+    besedilo: 'Vsak teden dobiš kratek pregled: kako je šel teden, kako napreduješ v primerjavi s prejšnjimi tedni in na kaj bova pazila naprej.'
+  - naslov: Od prvega 5k do državnih naslovov
+    besedilo: V skupini Loški tekači treniram rekreativce, v AK Škofja Loka tekmovalce. Pri tebi uporabim isto znanje, le prilagojeno tvoji ravni.
+  - naslov: Načrt sledi tvojemu tednu
+    besedilo: Če zboliš, imaš naporen teden ali greš na dopust, mi napišeš in načrt prestaviva. Ni ti treba sam ugibati, kateri trening izpustiti.
+  - naslov: Načrt v tvoji uri
+    besedilo: Treningi se iz intervals.icu prenesejo na Garmin, Coros, Suunto ali Polar. Na treningu samo slediš uri.
+mnenja:
+  naslov: Kaj pravijo tekači, s katerimi treniram
+  seznam:
+  - ime: Katja
+    slika: /img/av/katja.jpg
+    rezultat: Maraton
+    citat: Zaradi Nejca je tako tek, kot treningi pri njem, postal del mojega načina življenja. Bistveno je pripomogel k samemu razumevanju teka, treninga teka, seveda pa tudi bistvenemu izboljšanju tehnike teka in maratonskih rezultatov. […] Mož je z njegovo pomočjo pretekel maraton kljub poškodbi meniskusa.
+  - ime: Nina
+    slika: /img/av/nina.jpg
+    rezultat: 10 km · prvič pod 1 h
+    citat: 10 km na Konjiškem maratonu. 58:13, prvič pod 1 h 🥳
+  - ime: Anja
+    slika: /img/av/anja.jpg
+    rezultat: Najhitrejši maraton · 5 min hitreje
+    citat: Za mano je najtežji maraton. Ne zaradi višincev, temveč zaradi cca. 10K slabega makadama v klanec […] Nejc, hvala za super trening in spodbudo. Še 4 maratoni so pred mano.
+  - ime: Saša
+    slika: /img/av/sasa.jpg
+    rezultat: Prvi maraton
+    citat: Letos sem kot popolna začetnica uradno pretekla dva 10-kilometrska teka, dva polmaratona in svoj prvi maraton, vse s časi, na katere sem res ponosna.
+  - ime: Darja
+    slika: /img/av/darja.jpg
+    rezultat: Polmaraton · 2:21
+    citat: Polmaraton pod streho. 2:21, neuradni rezultat. Hvala za treninge. Tekla konstantni tempo, brez ustavljanja, samo 2 min za postaje. Sem zadovoljna.
+  - ime: Urban
+    slika: /img/av/urban.jpg
+    rezultat: 10 km · 38:56 · osebni rekord
+    citat: Personal best… Wuhuuuuu. 38:56. Tnx to Nejc 💪
+kako:
+  naslov: Kako poteka
+  uvod: Vse poteka prek intervals.icu in Viberja. Ti tečeš, jaz spremljam.
+  koraki:
+  - naslov: Prijava in pogovor
+    besedilo: Izpolniš kratek vprašalnik o ciljih, izkušnjah, poškodbah in o tem, koliko časa imaš za trening. Potem se slišiva po Viberju.
+  - naslov: Prvi načrt
+    besedilo: Načrt dobiš v intervals.icu, od tam se treningi prenesejo na tvojo uro.
+  - naslov: Tedenska analiza
+    besedilo: Vsak teden pogledam utrip, občutek napora in kako si opravil treninge. Dobiš kratek povzetek in smernice za naslednji teden.
+  - naslov: Sprotne prilagoditve
+    besedilo: Ko se kaj zalomi, mi napišeš na Viber in načrt prilagodiva.
+zakoga:
+  naslov: Za koga je online trenerstvo?
+  zate:
+  - se pripravljaš na polmaraton, maraton ali trail in želiš na start priti zdrav,
+  - so tvoji časi obstali in ne veš, kaj spremeniti,
+  - imaš službo in družino ter rabiš načrt, ki se prilagaja tvojemu tednu,
+  - se vračaš po poškodbi in želiš to narediti postopoma.
+  ni_zate:
+  - iščeš samo PDF načrt in ne želiš, da ga kdo spremlja,
+  - ne želiš deliti podatkov z ure ali povedati, kako se počutiš.
+  slika: /img/skupina.jpg
+cena:
+  naslov: Cena
+  uvod: Plačuješ mesečno. V ceni je vse, kar potrebuješ za pripravo na tekmo.
+  opombe:
+  - poudarek: Najprej načrt, potem račun.
+    besedilo: Račun pošljem, ko že imaš prvi načrt.
+  - poudarek: Si član Loških tekačev?
+    besedilo: Osebni online načrt lahko dodaš k skupinskim treningom za 50 € na mesec.
+  znesek: 100 €
+  obdobje: / mesec
+  vkljuceno:
+  - Osebni načrt v intervals.icu, sinhroniziran z uro
+  - Tedenska analiza treningov
+  - Sprotne prilagoditve načrta
+  - Vaje za moč in preventivo poškodb
+  - Komunikacija prek Viberja
+  - Strategija za tekmo (tempo, prehrana)
+o_meni:
+  naslov: O meni
+  odstavki:
+  - Sem Nejc Bončina, magister kineziologije iz Škofje Loke. Treniram rekreativce, ki tečejo svojih prvih 5 km, in tekmovalce, ki osvajajo državne naslove.
+  - Sem trener v Atletskem klubu Škofja Loka, vodim skupino Loški tekači in kineziološki studio Kinera, kjer delam s tekači po poškodbah. Zato pri načrtu ne gledam samo kilometrov, ampak tudi to, kako jih tvoje telo prenaša.
+  - Tudi sam veliko tečem, od maratona do 83 km na Backyard Ultra Ljubljana. Vem, kako je trening usklajevati s službo in vsem ostalim.
+  oznake:
+  - Mag. kin.
+  - Trener AK Škofja Loka
+  - Loški tekači
+  - Kinera kineziologija
+  slika: /img/tekma.jpg
+vprasanja:
+  naslov: Pogosta vprašanja
+  seznam:
+  - vprasanje: Ali je online tekaško trenerstvo primerno za začetnike?
+    odgovor: Ja. Načrt naredim glede na to, kje si zdaj, tudi če tečeš šele nekaj tednov. Pri začetnikih je še posebej pomembno, da obremenitev raste počasi.
+  - vprasanje: Ali se lahko pripravim tudi na trail tekmo?
+    odgovor: Ja. Načrt prilagodim tekmi, ki jo imaš v mislih, cestni ali trail.
+  - vprasanje: Katero uro potrebujem?
+    odgovor: Uro z merilcem srčnega utripa (Garmin, Coros, Suunto, Polar). Treningi se iz intervals.icu prenesejo na uro, tvoje aktivnosti pa se samodejno vrnejo k meni.
+  - vprasanje: Koliko treningov na teden bom imel?
+    odgovor: Odvisno od cilja in časa, ki ga imaš. Večina tekačev ima 3 do 6 treningov na teden, skupaj z vajami za moč.
+  - vprasanje: Kako dolga je priprava na maraton?
+    odgovor: Moji načrti za maraton trajajo 17 tednov. Če začneš z manjšo osnovo, je pred tem smiselno še nekaj tednov baze.
+  - vprasanje: Kaj če zbolim ali imam naporen teden v službi?
+    odgovor: Napišeš mi na Viber in načrt prilagodiva.
+  - vprasanje: Ali lahko treniram tudi v živo?
+    odgovor: Ja, v Škofji Loki vodim skupino Loški tekači. Članom je online načrt na voljo kot dodatek za 50 € na mesec.
+  - vprasanje: Kako odpovem?
+    odgovor: Kadarkoli. Dovolj je, da mi to sporočiš do konca meseca.
+zakljucek:
+  naslov: Imaš cilj za naslednjo sezono?
+  besedilo: Izpolni kratek vprašalnik. V nekaj dneh se ti oglasim in se dogovoriva za začetek.
+  prijavnica: https://docs.google.com/forms/d/e/1FAIpQLSeo4SS3bxL1d8Ce5k1pyg4K5ddnfFTUfznoUV3ROJ6v_RVGVQ/viewform

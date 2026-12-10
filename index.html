@@ -1,15 +1,18 @@
+---
+---
+{%- assign v = site.data.vsebina -%}
 <!DOCTYPE html>
 <html lang="sl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nejc Bončina - tekaški trener</title>
+<title>{{ v.seo.naslov }}</title>
 <meta name="claude:search" content="Prodajna pristajalna stran online tekaškega trenerja: težave tekačev, prednosti, kako poteka, mnenja, cena, pogosta vprašanja in prijava. Bež ozadje, temno modra in rdeča, portret trenerja v uvodu, ena dolga stran.">
-<meta name="description" content="Online tekaški trener in magister kineziologije. Osebni načrt za 10 km, polmaraton, maraton ali trail, tedenska analiza treningov in prilagoditve.">
+<meta name="description" content="{{ v.seo.opis | escape }}">
 <link rel="canonical" href="https://nejcboncina.github.io/">
 <meta name="robots" content="index,follow">
 <meta name="author" content="Nejc Bončina">
-<meta property="og:title" content="Nejc Bončina - tekaški trener">
+<meta property="og:title" content="{{ v.seo.naslov | escape }}">
 <meta property="og:description" content="Osebni tekaški načrt, tedenska analiza treningov in trener, ki ti odgovori sam. Prvi načrt dobiš, preden plačaš.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://nejcboncina.github.io/">
@@ -24,12 +27,7 @@
 {"@context":"https://schema.org","@graph":[
 {"@type":"Person","@id":"https://nejcboncina.github.io/#nejc","name":"Nejc Bončina","jobTitle":"Tekaški trener in kineziolog","honorificSuffix":"mag. kin.","image":"https://nejcboncina.github.io/img/profil.jpg","url":"https://nejcboncina.github.io/","address":{"@type":"PostalAddress","addressLocality":"Škofja Loka","addressCountry":"SI"},"knowsAbout":["tekaški trening","online tekaški trener","priprava na maraton","priprava na polmaraton","trail tek","kineziologija","preventiva tekaških poškodb","trening moči za tekače"],"worksFor":{"@type":"SportsOrganization","name":"AK Škofja Loka"},"sameAs":["https://www.instagram.com/nejcboncina/","https://www.strava.com/athletes/123665484","https://loskitekaci.com","https://kinera-kineziologija.com"]},
 {"@type":"ProfessionalService","@id":"https://nejcboncina.github.io/#trenerstvo","name":"Online tekaško trenerstvo – Nejc Bončina","url":"https://nejcboncina.github.io/","image":"https://nejcboncina.github.io/img/profil.jpg","provider":{"@id":"https://nejcboncina.github.io/#nejc"},"areaServed":{"@type":"Country","name":"Slovenija"},"address":{"@type":"PostalAddress","addressLocality":"Škofja Loka","addressCountry":"SI"},"description":"Osebni tekaški načrt v intervals.icu, tedenska analiza treningov, vaje za moč in komunikacija prek Viberja.","offers":{"@type":"Offer","price":"100","priceCurrency":"EUR","description":"mesečno"}},
-{"@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"Ali je online tekaško trenerstvo primerno za začetnike?","acceptedAnswer":{"@type":"Answer","text":"Ja. Načrt prilagodim tvoji trenutni pripravljenosti, tudi če tečeš šele nekaj tednov."}},
-{"@type":"Question","name":"Koliko stane online tekaški trener?","acceptedAnswer":{"@type":"Answer","text":"100 € na mesec. Račun pošljem, ko že imaš prvi načrt."}},
-{"@type":"Question","name":"Kako dolga je priprava na maraton?","acceptedAnswer":{"@type":"Answer","text":"Načrti za maraton trajajo 17 tednov. Če začneš z manjšo osnovo, je pred tem smiselno še nekaj tednov baze."}},
-{"@type":"Question","name":"Katero uro potrebujem?","acceptedAnswer":{"@type":"Answer","text":"Uro z merilcem srčnega utripa, npr. Garmin, Coros, Suunto ali Polar. Treningi se iz intervals.icu prenesejo na uro."}}
-]}
+{"@type":"FAQPage","mainEntity":[{% for x in v.vprasanja.seznam %}{"@type":"Question","name":{{ x.vprasanje | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ x.odgovor | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
 ]}
 </script>
 <style>
@@ -80,7 +78,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
 <nav><div class="wrap">
   <a class="logo" href="#">Nejc Bončina</a>
   <div class="links"><a href="#zakaj">Zakaj z mano</a><a href="#kako">Kako poteka</a><a href="#cena">Cena</a><a href="#omeni">O meni</a><a href="#vprasanja">Vprašanja</a></div>
-  <a class="btn" href="#prijava">Začniva s treningi</a>
+  <a class="btn" href="#prijava">{{ v.glava.gumb }}</a>
 </div></nav>
 
 <style>
@@ -98,12 +96,12 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
 <header class="hero band">
   <div class="wrap">
    <div>
-    <span class="kicker">Tekaški trener · mag. kineziologije</span>
-    <h1>Tekaški načrt, ki je narejen zate</h1>
-    <p class="lead">Sem Nejc, magister kineziologije in tekaški trener iz Škofje Loke. Za tvoj cilj načrtujem program tekaških treningov, nato pa ga vsak teden analiziram, ga po potrebi prilagodim in ti podam dodatne napotke. Tudi ko vmes pride bolezen, služba ali dopust.</p>
-    <div class="cta"><a class="btn" href="#prijava">Začniva s treningi</a><a class="btn ghost" href="#kako">Kako poteka trenerstvo?</a></div>
+    <span class="kicker">{{ v.glava.oznaka }}</span>
+    <h1>{{ v.glava.naslov }}</h1>
+    <p class="lead">{{ v.glava.uvod }}</p>
+    <div class="cta"><a class="btn" href="#prijava">{{ v.glava.gumb }}</a><a class="btn ghost" href="#kako">{{ v.glava.gumb_kako }}</a></div>
    </div>
-   <div class="ph"><img src="img/profil.jpg" alt="Nejc Bončina, online tekaški trener in kineziolog" width="1024" height="1024"></div>
+   <div class="ph"><img src="{{ v.glava.slika | relative_url }}" alt="Nejc Bončina, online tekaški trener in kineziolog" width="1024" height="1024"></div>
   </div>
 </header>
 
@@ -116,10 +114,9 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
 </style>
 <section class="facts band" aria-label="Kaj dobiš">
   <div class="wrap">
-    <div><b>Načrt za tvoj cilj</b><span>10 km, polmaraton, maraton ali trail.</span></div>
-    <div><b>Trener in kineziolog</b><span>Gledam tudi na moč in poškodbe.</span></div>
-    <div><b>Pregled vsak teden</b><span>Utrip, občutek napora, napredek.</span></div>
-    <div><b>Pišeš direktno meni</b><span>Na Viber. Odgovorim ti jaz.</span></div>
+    {%- for x in v.vrstica %}
+    <div><b>{{ x.naslov }}</b><span>{{ x.opis }}</span></div>
+    {%- endfor %}
   </div>
 </section>
 
@@ -133,16 +130,13 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
 </style>
 <section class="band" id="problem" style="padding-block:clamp(40px,5vw,72px)"><div class="wrap prob">
   <div>
-    <h2>Se najdeš v čem od tega?</h2>
-    <p class="turn">Pri večini tekačev problem ni premalo treninga, ampak napačni treningi ob napačnem času. To se da hitro popraviti, če nekdo redno gleda tvoje podatke.</p>
+    <h2>{{ v.tezave.naslov }}</h2>
+    <p class="turn">{{ v.tezave.besedilo }}</p>
   </div>
   <ul class="plist">
-    <li>Tečeš že dlje časa, časi pa se ne premaknejo.</li>
-    <li>Ko dodaš kilometre, se oglasi koleno, Ahilova tetiva ali golen.</li>
-    <li>Načrt iz aplikacije ne ve, da si bil ta teden bolan ali do večera v službi.</li>
-    <li>Lahki teki so ti vedno malo prehitri, na intervalih pa zmanjka moči.</li>
-    <li>Prijavil si se na maraton in ne veš čisto točno, kako se lotiti priprav.</li>
-    <li>Vaje za moč vedno pustiš za naslednji teden.</li>
+    {%- for x in v.tezave.seznam %}
+    <li>{{ x }}</li>
+    {%- endfor %}
   </ul>
 </div></section>
 
@@ -157,15 +151,20 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
 @media(max-width:600px){.advs{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.a{padding:16px 14px;border-radius:14px}.a .ic{width:34px;height:34px;border-radius:9px;margin-bottom:10px}.a .ic svg{width:19px;height:19px}.a h3{font-size:15px}.a p{font-size:13px;line-height:1.45;margin-top:6px}}
 </style>
 <section class="band adv" id="zakaj"><div class="wrap">
-  <h2>Zakaj trenirati z mano</h2>
-  <p class="intro">Načrt danes naredi že vsaka aplikacija. Razlika je v tem, da tvoj načrt pišem in spremljam jaz in vem, kaj se ti dogaja.</p>
+  <h2>{{ v.zakaj.naslov }}</h2>
+  <p class="intro">{{ v.zakaj.uvod }}</p>
   <div class="advs">
-    <div class="a"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg></div><h3>Kineziolog, ne samo trener</h3><p>Kot kineziolog delam tudi s tekači po poškodbah. Zato imaš v načrtu vaje za moč, kilometre pa dodajava postopoma, da jih telo zdrži.</p></div>
-    <div class="a"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></div><h3>Utrip in občutek pred tempom</h3><p>Treninge ocenjujem po utripu in občutku napora. Če je tempo hitrejši od načrtovanega, utrip in počutje pa sta v redu, je vse ok.</p></div>
-    <div class="a"><div class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 15v2M12 11v6M16 8v9"/></svg></div><h3>Tedenska analiza</h3><p>Vsak teden dobiš kratek pregled: kako je šel teden, kako napreduješ v primerjavi s prejšnjimi tedni in na kaj bova pazila naprej.</p></div>
-    <div class="a"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Od prvega 5k do državnih naslovov</h3><p>V skupini Loški tekači treniram rekreativce, v AK Škofja Loka tekmovalce. Pri tebi uporabim isto znanje, le prilagojeno tvoji ravni.</p></div>
-    <div class="a"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Načrt sledi tvojemu tednu</h3><p>Če zboliš, imaš naporen teden ali greš na dopust, mi napišeš in načrt prestaviva. Ni ti treba sam ugibati, kateri trening izpustiti.</p></div>
-    <div class="a"><div class="ic"><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg></div><h3>Načrt v tvoji uri</h3><p>Treningi se iz intervals.icu prenesejo na Garmin, Coros, Suunto ali Polar. Na treningu samo slediš uri.</p></div>
+    {%- for x in v.zakaj.kartice %}
+    {%- assign ik = forloop.index0 | modulo: 6 %}
+    <div class="a"><div class="ic">{%- case ik %}
+      {%- when 0 %}<svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg>
+      {%- when 1 %}<svg viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>
+      {%- when 2 %}<svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 15v2M12 11v6M16 8v9"/></svg>
+      {%- when 3 %}<svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+      {%- when 4 %}<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+      {%- when 5 %}<svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>
+      {%- endcase %}</div><h3>{{ x.naslov }}</h3><p>{{ x.besedilo }}</p></div>
+    {%- endfor %}
   </div>
 </div></section>
 
@@ -187,9 +186,11 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
 @media(prefers-reduced-motion:reduce){.rtrack{animation:none;overflow-x:auto;width:100%}.r[aria-hidden]{display:none}}
 </style>
 <section class="band rev" id="mnenja"><div class="wrap">
-  <h2>Kaj pravijo tekači, s katerimi treniram</h2>
+  <h2>{{ v.mnenja.naslov }}</h2>
 </div>
-  <div class="revs"><div class="rtrack"><figure class="r"><div class="rh"><img src="img/av/katja.jpg" alt="" width="44" height="44"><b>Katja</b></div><div class="res">Maraton</div><blockquote>»Zaradi Nejca je tako tek, kot treningi pri njem, postal del mojega načina življenja. Bistveno je pripomogel k samemu razumevanju teka, treninga teka, seveda pa tudi bistvenemu izboljšanju tehnike teka in maratonskih rezultatov. […] Mož je z njegovo pomočjo pretekel maraton kljub poškodbi meniskusa.«</blockquote></figure><figure class="r"><div class="rh"><img src="img/av/nina.jpg" alt="" width="44" height="44"><b>Nina</b></div><div class="res">10 km · prvič pod 1 h</div><blockquote>»10 km na Konjiškem maratonu. 58:13, prvič pod 1 h 🥳«</blockquote></figure><figure class="r"><div class="rh"><img src="img/av/anja.jpg" alt="" width="44" height="44"><b>Anja</b></div><div class="res">Najhitrejši maraton · 5 min hitreje</div><blockquote>»Za mano je najtežji maraton. Ne zaradi višincev, temveč zaradi cca. 10K slabega makadama v klanec […] Nejc, hvala za super trening in spodbudo. Še 4 maratoni so pred mano.«</blockquote></figure><figure class="r"><div class="rh"><img src="img/av/sasa.jpg" alt="" width="44" height="44"><b>Saša</b></div><div class="res">Prvi maraton</div><blockquote>»Letos sem kot popolna začetnica uradno pretekla dva 10-kilometrska teka, dva polmaratona in svoj prvi maraton, vse s časi, na katere sem res ponosna.«</blockquote></figure><figure class="r"><div class="rh"><img src="img/av/darja.jpg" alt="" width="44" height="44"><b>Darja</b></div><div class="res">Polmaraton · 2:21</div><blockquote>»Polmaraton pod streho. 2:21, neuradni rezultat. Hvala za treninge. Tekla konstantni tempo, brez ustavljanja, samo 2 min za postaje. Sem zadovoljna.«</blockquote></figure><figure class="r"><div class="rh"><img src="img/av/urban.jpg" alt="" width="44" height="44"><b>Urban</b></div><div class="res">10 km · 38:56 · osebni rekord</div><blockquote>»Personal best… Wuhuuuuu. 38:56. Tnx to Nejc 💪«</blockquote></figure><figure class="r" aria-hidden="true"><div class="rh"><img src="img/av/katja.jpg" alt="" width="44" height="44"><b>Katja</b></div><div class="res">Maraton</div><blockquote>»Zaradi Nejca je tako tek, kot treningi pri njem, postal del mojega načina življenja. Bistveno je pripomogel k samemu razumevanju teka, treninga teka, seveda pa tudi bistvenemu izboljšanju tehnike teka in maratonskih rezultatov. […] Mož je z njegovo pomočjo pretekel maraton kljub poškodbi meniskusa.«</blockquote></figure><figure class="r" aria-hidden="true"><div class="rh"><img src="img/av/nina.jpg" alt="" width="44" height="44"><b>Nina</b></div><div class="res">10 km · prvič pod 1 h</div><blockquote>»10 km na Konjiškem maratonu. 58:13, prvič pod 1 h 🥳«</blockquote></figure><figure class="r" aria-hidden="true"><div class="rh"><img src="img/av/anja.jpg" alt="" width="44" height="44"><b>Anja</b></div><div class="res">Najhitrejši maraton · 5 min hitreje</div><blockquote>»Za mano je najtežji maraton. Ne zaradi višincev, temveč zaradi cca. 10K slabega makadama v klanec […] Nejc, hvala za super trening in spodbudo. Še 4 maratoni so pred mano.«</blockquote></figure><figure class="r" aria-hidden="true"><div class="rh"><img src="img/av/sasa.jpg" alt="" width="44" height="44"><b>Saša</b></div><div class="res">Prvi maraton</div><blockquote>»Letos sem kot popolna začetnica uradno pretekla dva 10-kilometrska teka, dva polmaratona in svoj prvi maraton, vse s časi, na katere sem res ponosna.«</blockquote></figure><figure class="r" aria-hidden="true"><div class="rh"><img src="img/av/darja.jpg" alt="" width="44" height="44"><b>Darja</b></div><div class="res">Polmaraton · 2:21</div><blockquote>»Polmaraton pod streho. 2:21, neuradni rezultat. Hvala za treninge. Tekla konstantni tempo, brez ustavljanja, samo 2 min za postaje. Sem zadovoljna.«</blockquote></figure><figure class="r" aria-hidden="true"><div class="rh"><img src="img/av/urban.jpg" alt="" width="44" height="44"><b>Urban</b></div><div class="res">10 km · 38:56 · osebni rekord</div><blockquote>»Personal best… Wuhuuuuu. 38:56. Tnx to Nejc 💪«</blockquote></figure></div></div>
+  <div class="revs"><div class="rtrack">
+  {%- for k in (1..2) %}{% if k == 2 %}{% assign h = ' aria-hidden="true"' %}{% else %}{% assign h = '' %}{% endif %}
+  {%- for x in v.mnenja.seznam %}<figure class="r"{{ h }}><div class="rh"><img src="{{ x.slika | relative_url }}" alt="" width="44" height="44"><b>{{ x.ime }}</b></div>{% if x.rezultat %}<div class="res">{{ x.rezultat }}</div>{% endif %}<blockquote>»{{ x.citat }}«</blockquote></figure>{% endfor %}{% endfor %}</div></div>
 </section>
 
 <style>
@@ -202,13 +203,12 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
 @media(max-width:600px){.steps{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band kako" id="kako"><div class="wrap">
-  <h2>Kako poteka</h2>
-  <p class="intro">Vse poteka prek intervals.icu in Viberja. Ti tečeš, jaz spremljam.</p>
+  <h2>{{ v.kako.naslov }}</h2>
+  <p class="intro">{{ v.kako.uvod }}</p>
   <div class="steps">
-    <div class="step"><span class="wk">Korak 1</span><h3>Prijava in pogovor</h3><p>Izpolniš kratek vprašalnik o ciljih, izkušnjah, poškodbah in o tem, koliko časa imaš za trening. Potem se slišiva po Viberju.</p></div>
-    <div class="step"><span class="wk">Korak 2</span><h3>Prvi načrt</h3><p>Načrt dobiš v intervals.icu, od tam se treningi prenesejo na tvojo uro.</p></div>
-    <div class="step"><span class="wk">Korak 3</span><h3>Tedenska analiza</h3><p>Vsak teden pogledam utrip, občutek napora in kako si opravil treninge. Dobiš kratek povzetek in smernice za naslednji teden.</p></div>
-    <div class="step"><span class="wk">Korak 4</span><h3>Sprotne prilagoditve</h3><p>Ko se kaj zalomi, mi napišeš na Viber in načrt prilagodiva.</p></div>
+    {%- for x in v.kako.koraki %}
+    <div class="step"><span class="wk">Korak {{ forloop.index }}</span><h3>{{ x.naslov }}</h3><p>{{ x.besedilo }}</p></div>
+    {%- endfor %}
   </div>
 </div></section>
 
@@ -224,21 +224,21 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
 </style>
 <section class="band" id="zakoga" style="background:var(--card)"><div class="wrap split">
   <div>
-    <h2>Za koga je online trenerstvo?</h2>
+    <h2>{{ v.zakoga.naslov }}</h2>
     <p class="who-h">Zate, če:</p>
     <ul class="who">
-      <li>se pripravljaš na polmaraton, maraton ali trail in želiš na start priti zdrav,</li>
-      <li>so tvoji časi obstali in ne veš, kaj spremeniti,</li>
-      <li>imaš službo in družino ter rabiš načrt, ki se prilagaja tvojemu tednu,</li>
-      <li>se vračaš po poškodbi in želiš to narediti postopoma.</li>
+      {%- for x in v.zakoga.zate %}
+      <li>{{ x }}</li>
+      {%- endfor %}
     </ul>
     <p class="who-h">Ni zate, če:</p>
     <ul class="who no">
-      <li>iščeš samo PDF načrt in ne želiš, da ga kdo spremlja,</li>
-      <li>ne želiš deliti podatkov z ure ali povedati, kako se počutiš.</li>
+      {%- for x in v.zakoga.ni_zate %}
+      <li>{{ x }}</li>
+      {%- endfor %}
     </ul>
   </div>
-  <img src="img/skupina.jpg" alt="Nejc Bončina s tekači na atletskem stadionu v Škofji Loki" loading="lazy" style="object-position:50% 70%">
+  <img src="{{ v.zakoga.slika | relative_url }}" alt="Nejc Bončina s tekači na atletskem stadionu v Škofji Loki" loading="lazy" style="object-position:50% 70%">
 </div></section>
 
 <style>
@@ -255,22 +255,20 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
 </style>
 <section class="band" id="cena"><div class="wrap price">
   <div>
-    <h2>Cena</h2>
-    <p class="intro">Plačuješ mesečno. V ceni je vse, kar potrebuješ za pripravo na tekmo.</p>
-    <div class="note"><b>Najprej načrt, potem račun.</b> Račun pošljem, ko že imaš prvi načrt.</div>
-    <div class="note"><b>Si član Loških tekačev?</b> Osebni online načrt lahko dodaš k skupinskim treningom za 50 € na mesec.</div>
+    <h2>{{ v.cena.naslov }}</h2>
+    <p class="intro">{{ v.cena.uvod }}</p>
+    {%- for x in v.cena.opombe %}
+    <div class="note"><b>{{ x.poudarek }}</b> {{ x.besedilo }}</div>
+    {%- endfor %}
   </div>
   <div class="pcard">
-    <div class="amt">100 € <small>/ mesec</small></div>
+    <div class="amt">{{ v.cena.znesek }} <small>{{ v.cena.obdobje }}</small></div>
     <ul>
-      <li>Osebni načrt v intervals.icu, sinhroniziran z uro</li>
-      <li>Tedenska analiza treningov</li>
-      <li>Sprotne prilagoditve načrta</li>
-      <li>Vaje za moč in preventivo poškodb</li>
-      <li>Komunikacija prek Viberja</li>
-      <li>Strategija za tekmo (tempo, prehrana)</li>
+      {%- for x in v.cena.vkljuceno %}
+      <li>{{ x }}</li>
+      {%- endfor %}
     </ul>
-    <a class="btn" href="#prijava">Začniva s treningi</a>
+    <a class="btn" href="#prijava">{{ v.glava.gumb }}</a>
   </div>
 </div></section>
 
@@ -281,13 +279,13 @@ nav .btn{min-height:42px;padding:0 18px;font-size:14px}
 .cred span{border:1.5px solid color-mix(in srgb,var(--bg) 40%,transparent);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:500}
 </style>
 <section class="band about" id="omeni"><div class="wrap split">
-  <img src="img/tekma.jpg" alt="Nejc Bončina na Ljubljanskem maratonu" style="object-position:50% 20%">
+  <img src="{{ v.o_meni.slika | relative_url }}" alt="Nejc Bončina na Ljubljanskem maratonu" style="object-position:50% 20%">
   <div>
-    <h2>O meni</h2>
-    <p style="margin-top:20px">Sem Nejc Bončina, magister kineziologije iz Škofje Loke. Treniram rekreativce, ki tečejo svojih prvih 5 km, in tekmovalce, ki osvajajo državne naslove.</p>
-    <p>Sem trener v Atletskem klubu Škofja Loka, vodim skupino Loški tekači in kineziološki studio Kinera, kjer delam s tekači po poškodbah. Zato pri načrtu ne gledam samo kilometrov, ampak tudi to, kako jih tvoje telo prenaša.</p>
-    <p>Tudi sam veliko tečem, od maratona do 83 km na Backyard Ultra Ljubljana. Vem, kako je trening usklajevati s službo in vsem ostalim.</p>
-    <div class="cred"><span>Mag. kin.</span><span>Trener AK Škofja Loka</span><span>Loški tekači</span><span>Kinera kineziologija</span></div>
+    <h2>{{ v.o_meni.naslov }}</h2>
+    {%- for x in v.o_meni.odstavki %}
+    <p{% if forloop.first %} style="margin-top:20px"{% endif %}>{{ x }}</p>
+    {%- endfor %}
+    <div class="cred">{% for x in v.o_meni.oznake %}<span>{{ x }}</span>{% endfor %}</div>
   </div>
 </div></section>
 
@@ -301,16 +299,11 @@ details[open] summary::after{content:"–"}
 details p{padding:0 22px 18px;margin:0;color:var(--soft);font-size:16px}
 </style>
 <section class="band" id="vprasanja"><div class="wrap faq">
-  <h2>Pogosta vprašanja</h2>
+  <h2>{{ v.vprasanja.naslov }}</h2>
   <div style="margin-top:28px">
-    <details><summary>Ali je online tekaško trenerstvo primerno za začetnike?</summary><p>Ja. Načrt naredim glede na to, kje si zdaj, tudi če tečeš šele nekaj tednov. Pri začetnikih je še posebej pomembno, da obremenitev raste počasi.</p></details>
-    <details><summary>Ali se lahko pripravim tudi na trail tekmo?</summary><p>Ja. Načrt prilagodim tekmi, ki jo imaš v mislih, cestni ali trail.</p></details>
-    <details><summary>Katero uro potrebujem?</summary><p>Uro z merilcem srčnega utripa (Garmin, Coros, Suunto, Polar). Treningi se iz intervals.icu prenesejo na uro, tvoje aktivnosti pa se samodejno vrnejo k meni.</p></details>
-    <details><summary>Koliko treningov na teden bom imel?</summary><p>Odvisno od cilja in časa, ki ga imaš. Večina tekačev ima 3 do 6 treningov na teden, skupaj z vajami za moč.</p></details>
-    <details><summary>Kako dolga je priprava na maraton?</summary><p>Moji načrti za maraton trajajo 17 tednov. Če začneš z manjšo osnovo, je pred tem smiselno še nekaj tednov baze.</p></details>
-    <details><summary>Kaj če zbolim ali imam naporen teden v službi?</summary><p>Napišeš mi na Viber in načrt prilagodiva.</p></details>
-    <details><summary>Ali lahko treniram tudi v živo?</summary><p>Ja, v Škofji Loki vodim skupino Loški tekači. Članom je online načrt na voljo kot dodatek za 50 € na mesec.</p></details>
-    <details><summary>Kako odpovem?</summary><p>Kadarkoli. Dovolj je, da mi to sporočiš do konca meseca.</p></details>
+    {%- for x in v.vprasanja.seznam %}
+    <details><summary>{{ x.vprasanje }}</summary><p>{{ x.odgovor }}</p></details>
+    {%- endfor %}
   </div>
 </div></section>
 
@@ -325,9 +318,9 @@ details p{padding:0 22px 18px;margin:0;color:var(--soft);font-size:16px}
 .soft a{font-weight:700;color:var(--red)}
 </style>
 <section class="band final" id="prijava"><div class="wrap">
-  <h2>Imaš cilj za naslednjo sezono?</h2>
-  <p>Izpolni kratek vprašalnik. V nekaj dneh se ti oglasim in se dogovoriva za začetek.</p>
-  <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSeo4SS3bxL1d8Ce5k1pyg4K5ddnfFTUfznoUV3ROJ6v_RVGVQ/viewform">Začniva s treningi</a>
+  <h2>{{ v.zakljucek.naslov }}</h2>
+  <p>{{ v.zakljucek.besedilo }}</p>
+  <a class="btn" href="{{ v.zakljucek.prijavnica }}">{{ v.glava.gumb }}</a>
 </div></section>
 
 
