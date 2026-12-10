@@ -140,14 +140,17 @@ zakoga:
   naslov: Za koga je online trenerstvo?
   zate:
     - >-
-      se pripravljaš na polmaraton, maraton ali trail in želiš na start priti
-      zdrav,
+      se pripravljaš na 5 km, 10 km, polmaraton ali maraton in želiš na start
+      priti zdrav in v top formi,
     - so tvoji časi obstali in ne veš, kaj spremeniti,
     - imaš službo in družino ter rabiš načrt, ki se prilagaja tvojemu tednu,
     - se vračaš po poškodbi in želiš to narediti postopoma.
   ni_zate:
-    - iščeš samo PDF načrt in ne želiš, da ga kdo spremlja,
+    - iščeš samo generičen PDF načrt treninga in ne želiš, da ga kdo spremlja,
     - ne želiš deliti podatkov z ure ali povedati, kako se počutiš.
+    - >-
+      želiš v 8 tednih izboljšati svoj rezultat na 10 km za 10 minut. (tekaški
+      treningi so dolgoročen proces)
   slika: /img/skupina.jpg
 cena:
   naslov: Cena
