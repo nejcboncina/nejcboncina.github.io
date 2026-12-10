@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://trenerstvo-nejcboncina.si/sitemap.xml
+Sitemap: https://nejcboncina.github.io/sitemap.xml
