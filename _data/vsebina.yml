@@ -68,11 +68,11 @@ zakaj:
     - naslov: Načrt sledi tvojemu tednu
       besedilo: >-
         Če zboliš, imaš naporen teden ali greš na dopust, mi napišeš in načrt
-        prestaviva. Ni ti treba sam ugibati, kateri trening izpustiti.
-    - naslov: Načrt v tvoji uri
+        prilagodiva. Ni ti treba sam ugibati, kateri trening izpustiti.
+    - naslov: Načrt na tvoji uri
       besedilo: >-
         Treningi se iz intervals.icu prenesejo na Garmin, Coros, Suunto ali
-        Polar. Na treningu samo slediš uri.
+        Polar. Na treningu lahko tako samo slediš uri.
 mnenja:
   naslov: Kaj pravijo tekači, s katerimi treniram
   seznam:
@@ -115,19 +115,25 @@ mnenja:
       rezultat: 10 km · 38:56 · osebni rekord
       citat: Personal best… Wuhuuuuu. 38:56. Tnx to Nejc 💪
 kako:
-  naslov: Kako poteka
-  uvod: Vse poteka prek intervals.icu in Viberja. Ti tečeš, jaz spremljam.
+  naslov: Kako poteka trenerstvo
+  uvod: >-
+    Vse poteka prek platforme intervals.icu in Viberja. Jaz načrtujem in
+    analiziram, ti tečeš.
   koraki:
     - naslov: Prijava in pogovor
       besedilo: >-
         Izpolniš kratek vprašalnik o ciljih, izkušnjah, poškodbah in o tem,
-        koliko časa imaš za trening. Potem se slišiva po Viberju.
+        koliko časa imaš za trening. Potem se slišiva po Viberju in urediva
+        celoten proces "onboardinga".
     - naslov: Prvi načrt
-      besedilo: Načrt dobiš v intervals.icu, od tam se treningi prenesejo na tvojo uro.
+      besedilo: >-
+        Načrt dobiš v platformo intervals.icu, od tam se treningi prenesejo na
+        tvojo uro. Ti pa samo treniraš.
     - naslov: Tedenska analiza
       besedilo: >-
-        Vsak teden pogledam utrip, občutek napora in kako si opravil treninge.
-        Dobiš kratek povzetek in smernice za naslednji teden.
+        Vsak teden pogledam, kako si opravil treninge (tempo, utrip, občutek
+        napora) in kako si se regeneriral (spanje, srčni utrip v mirovanju,
+        HRV). Dobiš kratek povzetek in smernice za naslednji teden.
     - naslov: Sprotne prilagoditve
       besedilo: Ko se kaj zalomi, mi napišeš na Viber in načrt prilagodiva.
 zakoga:
