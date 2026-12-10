@@ -17,41 +17,43 @@ glava:
   slika: /img/profil.jpg
 vrstica:
   - naslov: Načrt za tvoj cilj
-    opis: 10 km, polmaraton, maraton ali trail.
-  - naslov: Trener in kineziolog
-    opis: Gledam tudi na moč in poškodbe.
-  - naslov: Pregled vsak teden
-    opis: Utrip, občutek napora, napredek.
-  - naslov: Pišeš direktno meni
-    opis: Na Viber. Odgovorim ti jaz.
+    opis: 10 km, polmaraton, ali maraton
+  - naslov: Tekaški trener in kineziolog
+    opis: Poleg tekaških treningov dobiš tudi program vaj za moč
+  - naslov: Tedenska analiza načrta
+    opis: Utrip, občutek napora, napredek, regeneracija
+  - naslov: Stalna komunikacija z mano
+    opis: Vmes kaj ni jasno? Pišeš mi na Viber. Odgovorim ti jaz (ne AI).
 tezave:
   naslov: Se najdeš v čem od tega?
   besedilo: >-
-    Pri večini tekačev problem ni premalo treninga, ampak napačni treningi ob
-    napačnem času. To se da hitro popraviti, če nekdo redno gleda tvoje podatke.
+    Pri večini tekačev problem ni premalo treninga, ampak napake v načrtovanju
+    treningov, čemur sledijo poškodbe ali stagniranje napredka. Temu se izognemo
+    z ustreznim načrtovanjem in sprotnim prilagajanjem načrta treninga.
   seznam:
-    - Tečeš že dlje časa, časi pa se ne premaknejo.
+    - Tečeš vedno več, rezultati pa ostajajo enaki.
     - Ko dodaš kilometre, se oglasi koleno, Ahilova tetiva ali golen.
     - >-
-      Načrt iz aplikacije ne ve, da si bil ta teden bolan ali do večera v
-      službi.
-    - Lahki teki so ti vedno malo prehitri, na intervalih pa zmanjka moči.
+      Generičen načrt iz aplikacije ali AI ne ve, da si bil ta teden bolan ali
+      do večera v službi.
+    - Lahke teke vedno tečeš malo prehitro, na intervalih pa si potem "prazen".
     - Prijavil si se na maraton in ne veš čisto točno, kako se lotiti priprav.
     - Vaje za moč vedno pustiš za naslednji teden.
 zakaj:
   naslov: Zakaj trenirati z mano
   uvod: >-
-    Načrt danes naredi že vsaka aplikacija. Razlika je v tem, da tvoj načrt
-    pišem in spremljam jaz in vem, kaj se ti dogaja.
+    Generičen načrt tekaškega treninga danes naredi že vsaka AI aplikacija.
+    Razlika je v tem, da tvoj načrt pišem in analiziram jaz in ga prilagajam na
+    podlagi večletnih izkušenj tekaškega trenerstva.
   kartice:
     - naslov: Kineziolog, ne samo trener
       besedilo: >-
-        Kot kineziolog delam tudi s tekači po poškodbah. Zato imaš v načrtu vaje
-        za moč, kilometre pa dodajava postopoma, da jih telo zdrži.
+        Kot kineziolog delam tudi s tekači po poškodbah. Zato v načrtu  dobiš
+        tudi vaje za moč, kilometre pa dodajava postopoma, da jih telo zdrži.
     - naslov: Utrip in občutek pred tempom
       besedilo: >-
-        Treninge ocenjujem po utripu in občutku napora. Če je tempo hitrejši od
-        načrtovanega, utrip in počutje pa sta v redu, je vse ok.
+        Treninge v prvi vrsti pišem po utripu in občutku napora, šele na to po
+        tempu. Tako tudi na slab (ali pa dober) dan narediš odličen trening.
     - naslov: Tedenska analiza
       besedilo: >-
         Vsak teden dobiš kratek pregled: kako je šel teden, kako napreduješ v
